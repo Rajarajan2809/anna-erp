@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "name": "Social Connect Platform",
+      "description": "A comprehensive social platform integrating real-time messaging, post feeds, and user profile management.",
+      "techStack": "MongoDB, Express.js, React, Node.js",
+      "status": "In Progress",
+      "createdAt": "2026-05-25T10:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "E-Commerce HyperMart",
+      "description": "Full-stack digital storefront with transactional APIs, inventory control systems, and a shopping cart workflow.",
+      "techStack": "React, Tailwind, Node, Express, MongoDB",
+      "status": "Completed",
+      "createdAt": "2026-05-28T14:30:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "SaaS Billing Dashboard",
+      "description": "Subscription metrics, analytics visualizer, and Stripe API proxy integration built with classic MERN architecture.",
+      "techStack": "React, Express, MongoDB, Recharts",
+      "status": "Planning",
+      "createdAt": "2026-05-30T09:12:00.000Z"
+    }
+  ],
+  "schemas": [
+    {
+      "id": "s1",
+      "name": "User",
+      "fields": [
+        { "name": "username", "type": "String", "required": true, "unique": true },
+        { "name": "email", "type": "String", "required": true, "unique": true },
+        { "name": "passwordHash", "type": "String", "required": true, "unique": false },
+        { "name": "profilePic", "type": "String", "required": false, "unique": false },
+        { "name": "bio", "type": "String", "required": false, "unique": false }
+      ],
+      "createdAt": "2026-05-31T11:00:00.000Z"
+    },
+    {
+      "id": "s2",
+      "name": "Product",
+      "fields": [
+        { "name": "title", "type": "String", "required": true, "unique": false },
+        { "name": "description", "type": "String", "required": false, "unique": false },
+        { "name": "price", "type": "Number", "required": true, "unique": false },
+        { "name": "category", "type": "String", "required": true, "unique": false },
+        { "name": "stock", "type": "Number", "required": true, "unique": false }
+      ],
+      "createdAt": "2026-05-31T12:00:00.000Z"
+    }
+  ],
+  "systemStats": {
+    "totalQueries": 0,
+    "schemasGenerated": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Daily thanthi Annadurai ERP",
+  "description": "An interactive full-stack ERP hub with custom dashboards, secure sandbox enterprise authentication, and advanced reporting metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
